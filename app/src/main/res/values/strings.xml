@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">EchoCycle</string>
+    <string name="listener_service_label">EchoCycle · Rotador nativo</string>
+    <string name="tile_label">EchoCycle</string>
+    <string name="test_channel_name">Prueba de rotación</string>
+    <string name="test_channel_desc">Canal que usa el tono predeterminado del sistema para probar la rotación real.</string>
+</resources>
