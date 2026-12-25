@@ -4,6 +4,9 @@ App Android 100% offline (Kotlin + Jetpack Compose) que rota automáticamente el
 
 Al usar el tono nativo del sistema (`RingtoneManager`), cuando silencias el teléfono o activas *Vibración* / *No Molestar*, Android lo respeta exactamente igual que siempre.
 
+## Descargar APK (v1.0.0)
+- [Descargar `EchoCycle-v1.0.0-debug.apk`](https://github.com/yareduquillas-hash/EchoCycle/raw/main/releases/EchoCycle-v1.0.0-debug.apk)
+
 ## Características
 - **Paquetes de sonidos (Sound Packs):** precargado con plantillas listas para *Hornet · Silksong*, *Gusanos · Hollow Knight*, *Pulgas · Silksong* y *Hornet · Llamadas* — puedes crear todos los packs que quieras con tus propios `.mp3`, `.ogg`, `.wav`, `.m4a`, `.flac` u `.opus`.
 - **Rotación inteligente:** modo **En orden** o **Aleatorio sin repetir (*shuffle-bag*)** + reordenamiento arrastrando.
